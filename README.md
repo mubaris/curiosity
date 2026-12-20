@@ -31,7 +31,7 @@ To use the web app, you need to submit Github Token to access Github API. Genera
 
 Curiosity Chrome extension is available now. Which is made by [Aswanth](https://github.com/aswanthkoleri)
 
-[Get Chrome Extension](https://chrome.google.com/webstore/detail/curiosity/pmggmachmjpmgmfpgbfgdnhheneiedhj)
+[Get Chrome Extension](https://chrome.google.com/webstore/detail/curiosity/gnjllafjapcgbmblagbbldmncpmnhipp)
 
 [Have a look at Repo](https://github.com/aswanthkoleri/Curiosity)
 
